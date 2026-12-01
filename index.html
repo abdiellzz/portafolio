@@ -28,7 +28,7 @@
   <link rel="apple-touch-icon" href="assets/img/favicon.svg">
   <link rel="preload" href="assets/fonts/jetbrains-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/app.css?v=20261119y">
+  <link rel="stylesheet" href="assets/css/app.css?v=20261119z">
 
   <script>document.documentElement.classList.add('js');</script>
 
@@ -126,12 +126,17 @@
           </dl>
         </div>
 
-        <div class="terminal-card">
+        <div class="terminal-card hero-profile-card">
           <div class="terminal-bar">
             <span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span>
             <span class="terminal-title">abdiel@camargo: ~</span>
           </div>
-          <pre class="terminal" id="terminal" aria-label="Resumen del perfil en formato de terminal">
+          <div class="hero-terminal-content">
+            <figure class="hero-portrait">
+              <img src="assets/img/profile-abdiel-camargo.png" width="400" height="400" decoding="async" fetchpriority="high" alt="Abdiel Camargo durante una presentación tecnológica">
+              <figcaption><span>Abdiel Camargo</span><small>Perfil profesional</small></figcaption>
+            </figure>
+            <pre class="terminal" id="terminal" aria-label="Resumen del perfil en formato de terminal">
 <span class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">whoami</span></span>
 <span class="t-line"><span class="t-out">abdiel_camargo</span><span class="t-dim"> — David, Panamá</span></span>
 <span class="t-line t-spacer"></span>
@@ -147,6 +152,7 @@
 <span class="t-line"><span class="t-accent">●</span> <span class="t-out">Soporte de TI · Universidad del Istmo</span></span>
 <span class="t-line"><span class="t-accent">●</span> <span class="t-out">IA local · ALLEN, 1.er lugar Feria MIDES</span></span>
 <span class="t-line"><span class="t-prompt">$</span> <span class="cursor" aria-hidden="true"></span></span></pre>
+          </div>
         </div>
       </div>
 

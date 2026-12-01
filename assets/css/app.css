@@ -464,6 +464,47 @@ button { font: inherit; color: inherit; }
 .terminal-dots { display: inline-flex; gap: 5px; flex: none; }
 .terminal-dots i { width: 7px; height: 7px; border-radius: 50%; background: #3a4350; display: block; }
 .terminal-title { font-family: var(--mono); font-size: 0.7rem; color: var(--dim); }
+.hero-terminal-content {
+  display: grid;
+  grid-template-columns: minmax(10rem, 0.78fr) minmax(0, 1.22fr);
+  align-items: stretch;
+}
+.hero-portrait {
+  position: relative;
+  min-height: 18.5rem;
+  margin: 0;
+  overflow: hidden;
+  border-right: 1px solid var(--line);
+  background: #111720;
+}
+.hero-portrait::after {
+  position: absolute;
+  content: "";
+  inset: 0;
+  background: linear-gradient(180deg, transparent 48%, rgba(4, 7, 10, 0.82) 100%);
+  pointer-events: none;
+}
+.hero-portrait img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+  filter: saturate(0.9) contrast(1.04);
+}
+.hero-portrait figcaption {
+  position: absolute;
+  z-index: 1;
+  right: 0.75rem;
+  bottom: 0.7rem;
+  left: 0.75rem;
+  display: grid;
+  gap: 0.12rem;
+  font-family: var(--mono);
+  line-height: 1.35;
+}
+.hero-portrait figcaption span { color: var(--text); font-size: 0.66rem; }
+.hero-portrait figcaption small { color: #bdc7d2; font-size: 0.56rem; }
 
 .terminal {
   margin: 0;
@@ -1780,6 +1821,8 @@ button { font: inherit; color: inherit; }
   .hero-highlights { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.6rem; margin-top: 2rem; }
   .highlight figcaption { padding: 0.48rem 0.55rem; font-size: 0.6rem; }
   .terminal { padding: 0.9rem 0.95rem 1rem; font-size: 0.7rem; line-height: 1.8; }
+  .hero-portrait { min-height: 0; }
+  .hero-portrait figcaption { right: 0.55rem; bottom: 0.55rem; left: 0.55rem; }
   .section { padding-block: 3rem; }
   .section-head { margin-bottom: 1.65rem; }
   .hero-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.9rem 1rem; }
@@ -1814,6 +1857,13 @@ button { font: inherit; color: inherit; }
   .areas-grid { grid-template-columns: 1fr; }
   .stack-grid { grid-template-columns: 1fr; }
   .hero-actions .btn { flex: 1 1 100%; }
+  .hero-terminal-content { grid-template-columns: 1fr; }
+  .hero-portrait {
+    min-height: 11rem;
+    border-right: 0;
+    border-bottom: 1px solid var(--line);
+  }
+  .hero-portrait img { object-position: center 34%; }
   .contact-links { align-items: flex-start; flex-direction: column; gap: 0.3rem; }
   .contact-links a { font-size: 0.74rem; }
   .brand-name { font-size: 0.82rem; }
