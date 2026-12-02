@@ -11,12 +11,12 @@ Interfaz limpia con acentos de terminal, sin decoración innecesaria:
 
 - **JetBrains Mono** para títulos, etiquetas y datos; **Inter** para párrafos.
 - Paleta oscura neutra (`#0c0e12`) con un único acento verde (`#7ee787`) y ámbar solo para premios.
-- Un solo componente de terminal en el hero (`$ whoami`, `cat estado.log`) como firma visual.
+- Gafete profesional en el hero, con foto, cinta, datos de formación y áreas de enfoque.
 - Secciones numeradas (`01`, `02`, …), tarjetas planas con bordes de 1 px y mucho aire.
 - Fondo decorativo de terminal: cuadrícula de celdas, halo de fósforo, franja de barrido,
   líneas de escaneo y viñeta, todo en una capa fija `aria-hidden` que respeta
   `prefers-reduced-motion` y desaparece al imprimir.
-- Sin degradados en los componentes, sombras duras, chips flotantes ni maquetas falsas.
+- Componentes sobrios, bordes de 1 px y un gafete de perfil con iluminación y profundidad controladas.
 
 ## Contenido del repositorio
 
@@ -25,7 +25,7 @@ Interfaz limpia con acentos de terminal, sin decoración innecesaria:
 ├── index.html                 # Página principal
 ├── aws-iam.html               # Proyecto: Introducción a AWS IAM
 ├── assets/
-│   ├── css/app.css           # Estilos, terminal y responsive
+│   ├── css/app.css           # Estilos, gafete de perfil y responsive
 │   ├── js/main.js             # Menú, scrollspy, progreso y animaciones
 │   ├── fonts/                 # JetBrains Mono e Inter autoalojadas
 │   ├── img/favicon.svg        # Icono del sitio
@@ -40,7 +40,7 @@ Interfaz limpia con acentos de terminal, sin decoración innecesaria:
 
 ## Secciones
 
-1. **Inicio** — presentación, logros y terminal con el perfil.
+1. **Inicio** — presentación, logros y gafete profesional con el perfil.
 2. **Sobre mí** — perfil, datos de contacto y descarga del CV.
 3. **Habilidades** — 9 áreas de especialidad con iconos SVG + stack de herramientas.
 4. **Experiencia** — Universidad del Istmo, AIESEC y pasantía en Institute College Panamá / CSCYT.

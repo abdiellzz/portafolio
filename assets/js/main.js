@@ -191,45 +191,6 @@
     revealEls.forEach(function (el) { revealObserver.observe(el); });
   }
 
-  /* ---------- Efecto de escritura del terminal ---------- */
-  var terminal = document.getElementById('terminal');
-  if (terminal && !prefersReducedMotion) {
-    var lines = Array.prototype.slice.call(terminal.querySelectorAll('.t-line'));
-    lines.forEach(function (line) { line.style.opacity = '0'; });
-
-    var played = false;
-    var play = function () {
-      if (played) return;
-      played = true;
-      lines.forEach(function (line, index) {
-        window.setTimeout(function () {
-          line.style.transition = 'opacity 0.28s ease';
-          line.style.opacity = '1';
-        }, index * 90);
-      });
-    };
-
-    if ('IntersectionObserver' in window) {
-      var termObserver = new IntersectionObserver(function (entries, observer) {
-        entries.forEach(function (entry) {
-          if (entry.isIntersecting) {
-            play();
-            observer.disconnect();
-          }
-        });
-      }, { threshold: 0.15 });
-      termObserver.observe(terminal);
-
-      // Respaldo por si ya es visible sin disparar el observer.
-      window.setTimeout(function () {
-        var rect = terminal.getBoundingClientRect();
-        if (rect.top < window.innerHeight && rect.bottom > 0) play();
-      }, 900);
-    } else {
-      play();
-    }
-  }
-
   /* ---------- Cierre del menú al navegar con el historial ---------- */
   window.addEventListener('hashchange', closeMenu);
 })();

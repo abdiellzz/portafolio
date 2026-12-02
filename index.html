@@ -28,7 +28,7 @@
   <link rel="apple-touch-icon" href="assets/img/favicon.svg">
   <link rel="preload" href="assets/fonts/jetbrains-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/app.css?v=20261201a">
+  <link rel="stylesheet" href="assets/css/app.css?v=20261202a">
 
   <script>document.documentElement.classList.add('js');</script>
 
@@ -126,33 +126,50 @@
           </dl>
         </div>
 
-        <div class="terminal-card hero-profile-card">
-          <div class="terminal-bar">
-            <span class="terminal-dots" aria-hidden="true"><i></i><i></i><i></i></span>
-            <span class="terminal-title">abdiel@camargo: ~</span>
+        <div class="hero-badge-shell" aria-label="Gafete profesional de Abdiel Camargo">
+          <div class="badge-lanyard" aria-hidden="true">
+            <span class="badge-lanyard-ribbon badge-lanyard-ribbon--left"></span>
+            <span class="badge-lanyard-ribbon badge-lanyard-ribbon--right"></span>
+            <span class="badge-lanyard-clasp"></span>
+            <span class="badge-lanyard-ring"></span>
           </div>
-          <div class="hero-terminal-content">
-            <figure class="hero-portrait">
+
+          <article class="hero-badge">
+            <span class="badge-slot" aria-hidden="true"></span>
+            <header class="badge-header">
+              <span>credencial</span>
+              <span>acceso: total</span>
+            </header>
+
+            <figure class="badge-portrait">
               <img src="assets/img/profile-abdiel-camargo.png" width="400" height="400" decoding="async" fetchpriority="high" alt="Abdiel Camargo durante una presentación tecnológica">
-              <figcaption><span>Abdiel Camargo</span><small>Perfil profesional</small></figcaption>
+              <span class="badge-corner badge-corner--top-left" aria-hidden="true"></span>
+              <span class="badge-corner badge-corner--top-right" aria-hidden="true"></span>
+              <span class="badge-corner badge-corner--bottom-left" aria-hidden="true"></span>
+              <span class="badge-corner badge-corner--bottom-right" aria-hidden="true"></span>
             </figure>
-            <pre class="terminal" id="terminal" aria-label="Resumen del perfil en formato de terminal">
-<span class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">whoami</span></span>
-<span class="t-line"><span class="t-out">abdiel_camargo</span><span class="t-dim"> — David, Panamá</span></span>
-<span class="t-line t-spacer"></span>
-<span class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">cat enfoque.txt</span></span>
-<span class="t-line"><span class="t-out">Ciberseguridad · Cloud · IA aplicada</span></span>
-<span class="t-line t-spacer"></span>
-<span class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">ls formacion/</span></span>
-<span class="t-line"><span class="t-out">ciberseguridad/  aws/  linux/  ia/</span></span>
-<span class="t-line t-spacer"></span>
-<span class="t-line"><span class="t-prompt">$</span> <span class="t-cmd">cat estado.log</span></span>
-<span class="t-line"><span class="t-accent">●</span> <span class="t-out">Universidad del Istmo · 3.er trimestre</span></span>
-<span class="t-line"><span class="t-accent">●</span> <span class="t-out">AWS Academy Cloud Foundations · en curso</span></span>
-<span class="t-line"><span class="t-accent">●</span> <span class="t-out">Soporte de TI · Universidad del Istmo</span></span>
-<span class="t-line"><span class="t-accent">●</span> <span class="t-out">IA local · ALLEN, 1.er lugar Feria MIDES</span></span>
-<span class="t-line"><span class="t-prompt">$</span> <span class="cursor" aria-hidden="true"></span></span></pre>
-          </div>
+
+            <div class="badge-intro">
+              <p class="badge-name">Abdiel Camargo</p>
+              <p>Construyo y protejo sistemas en la nube, con IA que corre en local.</p>
+            </div>
+
+            <ul class="badge-tags" aria-label="Áreas de enfoque">
+              <li>Ciberseguridad</li>
+              <li>Cloud</li>
+              <li>IA aplicada</li>
+            </ul>
+
+            <dl class="badge-details">
+              <div><dt>origen</dt><dd>David, Panamá</dd></div>
+              <div><dt>estudia</dt><dd>Universidad del Istmo</dd></div>
+              <div><dt>nivel</dt><dd>3.er trimestre</dd></div>
+              <div><dt>nube</dt><dd>AWS Academy Cloud Foundations</dd></div>
+              <div><dt>beca</dt><dd>Soporte de TI</dd></div>
+            </dl>
+
+            <div class="badge-barcode" role="img" aria-label="Código visual decorativo del gafete"></div>
+          </article>
         </div>
       </div>
 
@@ -699,6 +716,6 @@
     </div>
   </footer>
 
-  <script src="assets/js/main.js?v=20261114f" defer></script>
+  <script src="assets/js/main.js?v=20261202a" defer></script>
 </body>
 </html>
