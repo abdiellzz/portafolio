@@ -1841,6 +1841,68 @@ button { font: inherit; color: inherit; }
   border: 1px solid var(--accent-line);
   border-radius: 2px;
 }
+.guide-download {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.3rem;
+  max-width: 55rem;
+  padding: clamp(1.15rem, 3vw, 1.65rem);
+  border: 1px solid var(--accent-line);
+  border-radius: var(--radius);
+  background: linear-gradient(115deg, rgba(126, 231, 135, 0.09), rgba(126, 231, 135, 0.025));
+}
+.guide-download-label {
+  color: var(--accent);
+  font-family: var(--mono);
+  font-size: 0.68rem;
+  letter-spacing: 0.045em;
+  text-transform: uppercase;
+}
+.guide-download h3 {
+  margin-top: 0.42rem;
+  font-family: var(--mono);
+  font-size: clamp(1rem, 2vw, 1.22rem);
+  font-weight: 600;
+}
+.guide-download p:last-child {
+  max-width: 39rem;
+  margin-top: 0.43rem;
+  color: var(--muted);
+  font-size: 0.82rem;
+  line-height: 1.65;
+}
+.guide-download .btn { flex: none; }
+.guide-acknowledgement {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 1.25rem;
+  align-items: center;
+  max-width: 55rem;
+  margin-top: 1rem;
+  padding: 1.1rem 1.2rem;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  background: var(--panel);
+}
+.guide-acknowledgement img {
+  width: min(10rem, 28vw);
+  height: auto;
+  border: 1px solid var(--line);
+  border-radius: 4px;
+}
+.guide-acknowledgement h3 {
+  margin-top: 0.22rem;
+  font-family: var(--mono);
+  font-size: 0.93rem;
+  font-weight: 600;
+}
+.guide-acknowledgement p:last-child {
+  margin-top: 0.45rem;
+  color: var(--muted);
+  font-size: 0.83rem;
+  line-height: 1.65;
+}
 .guide-video-section { padding-bottom: clamp(4.5rem, 8vw, 7rem); }
 .video-frame {
   position: relative;
@@ -1960,6 +2022,9 @@ button { font: inherit; color: inherit; }
   .cert-date { display: none; }
   .footer-inner { justify-content: flex-start; }
   .guide-flow, .guide-media-grid-two, .guide-media-grid-three, .guide-assignment-grid { grid-template-columns: 1fr; }
+  .guide-download { align-items: stretch; flex-direction: column; }
+  .guide-download .btn { width: 100%; }
+  .guide-acknowledgement { grid-template-columns: 1fr; }
   .guide-section-head { margin-bottom: 1.5rem; }
   .guide-hero { padding-top: calc(var(--header-h) + 2.8rem); }
   .project-invite-inner { align-items: stretch; flex-direction: column; }

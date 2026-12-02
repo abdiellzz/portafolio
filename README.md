@@ -24,6 +24,7 @@ Interfaz limpia con acentos de terminal, sin decoración innecesaria:
 .
 ├── index.html                 # Página principal
 ├── aws-iam.html               # Proyecto: Introducción a AWS IAM
+├── kaizenlab.html             # Proyecto: KaizenLab (versión pública segura)
 ├── assets/
 │   ├── css/app.css           # Estilos, gafete de perfil y responsive
 │   ├── js/main.js             # Menú, scrollspy, progreso y animaciones
@@ -31,7 +32,9 @@ Interfaz limpia con acentos de terminal, sin decoración innecesaria:
 │   ├── img/favicon.svg        # Icono del sitio
 │   ├── img/og-image.png       # Imagen de vista previa para redes sociales
 │   ├── img/aws-iam/           # 23 capturas del laboratorio AWS IAM
+│   ├── img/kaizenlab/         # Evidencia pública y logo de agradecimiento de KaizenLab
 │   ├── img/certificates/      # Constancias y reconocimientos visuales
+│   ├── docs/                  # Informes públicos descargables
 │   └── cv/                    # Currículum en PDF descargable
 ├── .github/workflows/deploy.yml
 ├── .nojekyll                  # Evita el procesamiento con Jekyll en GitHub Pages
@@ -44,7 +47,7 @@ Interfaz limpia con acentos de terminal, sin decoración innecesaria:
 2. **Sobre mí** — perfil, datos de contacto y descarga del CV.
 3. **Habilidades** — 9 áreas de especialidad con iconos SVG + stack de herramientas.
 4. **Experiencia** — Universidad del Istmo, AIESEC y pasantía en Institute College Panamá / CSCYT.
-5. **Proyectos** — listado integrado al scroll de la página principal; actualmente incluye el laboratorio «Introducción a AWS IAM» con video, imágenes y documentación.
+5. **Proyectos** — listado integrado al scroll de la página principal; incluye «KaizenLab» con evidencia e informe público seguro, y «Introducción a AWS IAM» con video, imágenes y documentación.
 6. **Formación** — educación, certificaciones y reconocimientos con estado.
 7. **Contacto** — enlaces directos e iconos de correo, GitHub, LinkedIn y teléfono.
 
