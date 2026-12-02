@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-/x7W7R75k8Roq0WaVRQX9blP4OufE5xbAdzklGxsgpw='; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
   <meta name="referrer" content="strict-origin-when-cross-origin">
-  <title>KaizenLab — Abdiel Camargo</title>
-  <meta name="description" content="KaizenLab: laboratorio práctico de aprendizaje en ciberseguridad, virtualización, validación y resolución de incidencias.">
+  <title>De cero a CTF — Abdiel Camargo</title>
+  <meta name="description" content="De cero a CTF: infraestructura aislada, retos prácticos, automatización y validación para una actividad de ciberseguridad.">
   <meta name="author" content="Abdiel Camargo">
   <meta name="theme-color" content="#0c0e12">
   <link rel="canonical" href="https://abdiellzz.github.io/portafolio/kaizenlab.html">
@@ -15,7 +15,7 @@
   <link rel="apple-touch-icon" href="assets/img/favicon.svg">
   <link rel="preload" href="assets/fonts/jetbrains-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="assets/css/app.css?v=20261202a">
+  <link rel="stylesheet" href="assets/css/app.css?v=20261202b">
 
   <script>document.documentElement.classList.add('js');</script>
 </head>
@@ -60,115 +60,182 @@
       <div class="container guide-hero-grid">
         <div class="guide-hero-intro reveal" data-reveal>
           <a class="project-back" href="index.html#proyectos">← Volver a proyectos</a>
-          <p class="prompt-line"><span class="prompt" aria-hidden="true">$</span> cat kaizenlab-publico.md</p>
-          <p class="section-label"><span>PROYECTO</span> KaizenLab · Noviembre 2026</p>
-          <h1 id="project-title">Kaizen<span>Lab</span></h1>
+          <p class="prompt-line"><span class="prompt" aria-hidden="true">$</span> cat laboratorio-ctf-publico.md</p>
+          <p class="section-label"><span>PROYECTO</span> KaizenLab · actividad voluntaria · noviembre 2026</p>
+          <h1 id="project-title">De cero a <span>CTF</span></h1>
         </div>
 
         <div class="guide-hero-summary reveal" data-reveal>
-          <p class="guide-hero-subtitle">Laboratorio práctico para aprender, validar y resolver problemas.</p>
-          <p class="guide-hero-text">Una versión pública del proceso de preparación de un entorno de práctica, retos técnicos y acompañamiento a estudiantes. Conserva las lecciones de trabajo sin revelar datos operativos del laboratorio.</p>
+          <p class="guide-hero-subtitle">Infraestructura aislada, retos prácticos y validación de una actividad de ciberseguridad.</p>
+          <p class="guide-hero-text">Monté un laboratorio de práctica desde cero: preparé la base de virtualización, separé dos funciones del entorno, automaticé comprobaciones, diseñé retos y acompañé una actividad para estudiantes.</p>
           <div class="guide-tags" aria-label="Temas del proyecto">
-            <span>Virtualización</span><span>Servicios aislados</span><span>Automatización</span><span>Validación</span><span>Soporte</span>
+            <span>Virtualización</span><span>CTF</span><span>Automatización</span><span>Pruebas</span><span>Soporte</span>
           </div>
         </div>
 
         <figure class="guide-figure guide-figure-hero reveal" data-reveal>
-          <img src="assets/img/kaizenlab/kaizenlab-ctfd-retos.png" alt="Panel de administración de retos del entorno de práctica KaizenLab" width="1347" height="790" fetchpriority="high">
-          <figcaption>Vista del catálogo de retos del entorno de práctica. Solo se muestran contenidos de demostración.</figcaption>
+          <img src="assets/img/kaizenlab/kaizenlab-ctfd-retos.png" alt="Panel de retos configurados para la actividad de ciberseguridad" width="1347" height="790" fetchpriority="high">
+          <figcaption>Catálogo de retos del laboratorio CTF. Solo se muestran contenidos de demostración.</figcaption>
         </figure>
       </div>
     </section>
 
-    <section class="guide-section" aria-labelledby="overview-title">
+    <section class="guide-section" aria-labelledby="context-title">
       <div class="container">
         <header class="guide-section-head reveal" data-reveal>
-          <p class="section-label"><span>01</span> Panorama</p>
-          <h2 id="overview-title">Una práctica con proceso completo</h2>
-          <p>KaizenLab registró el recorrido desde la preparación del entorno hasta la validación final de una actividad técnica. El objetivo fue aprender a construir, comprobar y explicar cada paso con responsabilidad.</p>
+          <p class="section-label"><span>01</span> El proyecto</p>
+          <h2 id="context-title">Convertir una idea en una práctica lista para usar</h2>
+          <p>El proyecto no fue solo publicar retos. Requirió planificar un entorno de práctica, separar responsabilidades, preparar contenidos, comprobar accesos y resolver problemas antes de la actividad.</p>
         </header>
 
         <div class="guide-flow reveal" data-reveal>
-          <article><span>01</span><h3>Separar</h3><p>Definir funciones distintas para reducir el impacto de un cambio o incidente.</p></article>
-          <article><span>02</span><h3>Preparar</h3><p>Instalar, configurar y documentar un entorno de práctica controlado.</p></article>
-          <article><span>03</span><h3>Validar</h3><p>Comprobar los servicios y el recorrido esperado de participantes.</p></article>
+          <article><span>01</span><h3>Montar</h3><p>Preparar la base de virtualización y las funciones del laboratorio.</p></article>
+          <article><span>02</span><h3>Construir</h3><p>Crear retos, recursos y una práctica interactiva sin mezclar sus responsabilidades.</p></article>
+          <article><span>03</span><h3>Validar</h3><p>Probar servicios, accesos y la experiencia real de una persona participante.</p></article>
         </div>
 
         <div class="guide-table-wrap reveal" data-reveal>
           <table class="guide-table">
-            <caption>Qué se revisó durante el proyecto</caption>
-            <thead><tr><th scope="col">Fase</th><th scope="col">Propósito</th><th scope="col">Criterio de comprobación</th></tr></thead>
+            <caption>Ficha pública del trabajo realizado</caption>
+            <thead><tr><th scope="col">Elemento</th><th scope="col">Qué hice</th><th scope="col">Por qué importaba</th></tr></thead>
             <tbody>
-              <tr><td>Diseño</td><td>Separar la gestión de la actividad y el servicio de práctica.</td><td>Las funciones quedan definidas y aisladas por rol.</td></tr>
-              <tr><td>Despliegue</td><td>Preparar servicios con procedimientos repetibles.</td><td>El estado y la disponibilidad se revisan antes del uso.</td></tr>
-              <tr><td>Actividad</td><td>Organizar retos y acompañar a quienes participan.</td><td>El acceso y el flujo se prueban desde una cuenta sin privilegios.</td></tr>
+              <tr><td>Infraestructura</td><td>Monté un laboratorio de virtualización y preparé dos funciones separadas.</td><td>Evitar que la gestión de la actividad y la práctica interactiva dependieran del mismo servicio.</td></tr>
+              <tr><td>Contenido</td><td>Preparé 13 actividades: 12 retos empaquetados y un servicio web interactivo.</td><td>Ofrecer ejercicios de distintos tipos dentro de una misma experiencia.</td></tr>
+              <tr><td>Calidad</td><td>Automaticé comprobaciones y validé el recorrido desde una cuenta de participante.</td><td>Encontrar fallos antes de abrir la actividad.</td></tr>
+              <tr><td>Facilitación</td><td>Guié una actividad voluntaria, expliqué el proceso y atendí dudas e incidencias.</td><td>Conectar la parte técnica con aprendizaje, trabajo en equipo y resolución de problemas.</td></tr>
             </tbody>
           </table>
         </div>
 
         <div class="guide-callout reveal" data-reveal>
-          <p class="guide-callout-label">Alcance público</p>
-          <p>Esta página resume decisiones, método y aprendizajes. No publica direcciones, nombres de equipos, cuentas, rutas internas, credenciales, secretos ni configuraciones que puedan identificar la infraestructura original.</p>
+          <p class="guide-callout-label">Alcance real</p>
+          <p>Este fue un laboratorio de aprendizaje y una actividad voluntaria, no una plataforma de producción. Su valor está en el proceso completo: diseñar, construir, comprobar, documentar y mejorar.</p>
         </div>
       </div>
     </section>
 
-    <section class="guide-section guide-section-alt" aria-labelledby="build-title">
+    <section class="guide-section guide-section-alt" aria-labelledby="architecture-title">
       <div class="container">
         <header class="guide-section-head reveal" data-reveal>
-          <p class="section-label"><span>02</span> Construcción</p>
-          <h2 id="build-title">Instalar, preparar y documentar</h2>
-          <p>El laboratorio se preparó desde una instalación base, con componentes separados por función. La documentación permitió convertir decisiones y comprobaciones en un proceso que pudiera revisarse antes de la actividad.</p>
+          <p class="section-label"><span>02</span> Arquitectura</p>
+          <h2 id="architecture-title">Separar funciones para practicar con más control</h2>
+          <p>El laboratorio se organizó por roles. La plataforma que administra la actividad y el servicio de práctica interactiva se mantuvieron en funciones distintas dentro de un entorno aislado.</p>
+        </header>
+
+        <figure class="guide-figure guide-figure-wide reveal" data-reveal>
+          <img src="assets/img/kaizenlab/arquitectura-ctf-publica.svg" alt="Diagrama de funciones separadas en un laboratorio CTF público" width="1200" height="720" loading="lazy" decoding="async">
+          <figcaption>El diagrama conserva la decisión de diseño sin publicar identificadores ni parámetros operativos.</figcaption>
+        </figure>
+
+        <div class="guide-table-wrap reveal" data-reveal>
+          <table class="guide-table guide-table-compact">
+            <thead><tr><th scope="col">Rol</th><th scope="col">Responsabilidad</th><th scope="col">Validación aplicada</th></tr></thead>
+            <tbody>
+              <tr><td>Preparación</td><td>Generar recursos, empaquetar actividades y revisar entregables.</td><td>Comprobaciones previas antes de publicar cada actividad.</td></tr>
+              <tr><td>Plataforma de actividad</td><td>Presentar retos, gestionar el acceso y registrar el avance.</td><td>Prueba de visibilidad y acceso desde una cuenta sin privilegios.</td></tr>
+              <tr><td>Servicio de práctica</td><td>Ofrecer una experiencia web interactiva en una función aislada.</td><td>Revisión de disponibilidad y respuesta del servicio.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="guide-callout reveal" data-reveal>
+          <p class="guide-callout-label">Decisión de diseño</p>
+          <p>Separar funciones no elimina todos los riesgos, pero reduce el impacto de un problema y permite revisar cada parte con un propósito claro.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="guide-section" aria-labelledby="build-title">
+      <div class="container">
+        <header class="guide-section-head reveal" data-reveal>
+          <p class="section-label"><span>03</span> Infraestructura</p>
+          <h2 id="build-title">Del medio de instalación al entorno de práctica</h2>
+          <p>La infraestructura se montó manualmente desde una base limpia. Cada función del laboratorio se preparó de forma independiente para poder comprobarla, corregirla y documentarla.</p>
         </header>
 
         <ol class="guide-steps reveal" data-reveal>
-          <li>Preparar el sistema base y confirmar que inicia correctamente desde el almacenamiento del entorno.</li>
-          <li>Crear funciones separadas para la plataforma de la actividad y el servicio interactivo de práctica.</li>
-          <li>Aplicar automatización y comprobaciones de estado antes de cargar contenidos o abrir el acceso.</li>
-          <li>Registrar decisiones e incidencias para que cada corrección tenga una verificación posterior.</li>
+          <li>Instalar el entorno base y confirmar el inicio correcto desde el almacenamiento del laboratorio.</li>
+          <li>Crear las funciones separadas para la plataforma de actividad y el servicio de práctica interactiva.</li>
+          <li>Configurar conectividad y controles básicos antes de instalar o publicar contenidos.</li>
+          <li>Registrar decisiones e incidencias para que cada cambio tuviera una validación posterior.</li>
         </ol>
 
         <div class="guide-media-grid guide-media-grid-two">
           <figure class="guide-figure reveal" data-reveal>
             <img src="assets/img/kaizenlab/kaizenlab-instalacion.png" alt="Cierre de una instalación en consola antes de iniciar desde el almacenamiento" width="1347" height="842" loading="lazy" decoding="async">
-            <figcaption>Instalación base: el entorno confirma la retirada del medio de instalación antes del reinicio.</figcaption>
+            <figcaption>La instalación base confirma la retirada del medio antes del reinicio del entorno.</figcaption>
           </figure>
           <figure class="guide-figure reveal" data-reveal>
             <img src="assets/img/kaizenlab/kaizenlab-virtualizacion-segura.png" alt="Vista parcial de una consola de virtualización con los identificadores internos ocultos" width="443" height="218" loading="lazy" decoding="async">
-            <figcaption>Vista de virtualización con nombres e identificadores internos ocultos para esta publicación.</figcaption>
+            <figcaption>Vista de virtualización con nombres, identificadores y detalles operativos ocultos.</figcaption>
           </figure>
         </div>
 
         <div class="guide-callout reveal" data-reveal>
-          <p class="guide-callout-label">Diseño seguro de la evidencia</p>
-          <p>Las capturas se revisaron una por una. Cuando una imagen podía mostrar datos del entorno, se ocultó la información o se excluyó de esta versión pública.</p>
+          <p class="guide-callout-label">Publicación segura</p>
+          <p>Las capturas se revisaron una por una. Esta versión conserva la evidencia visual del proceso, pero excluye direcciones, nombres de equipos, usuarios, rutas, secretos e identificadores del laboratorio.</p>
         </div>
       </div>
     </section>
 
-    <section class="guide-section" aria-labelledby="operation-title">
+    <section class="guide-section guide-section-alt" aria-labelledby="challenges-title">
       <div class="container">
         <header class="guide-section-head reveal" data-reveal>
-          <p class="section-label"><span>03</span> Actividad y validación</p>
-          <h2 id="operation-title">Preparar retos y acompañar el aprendizaje</h2>
-          <p>La parte técnica se conectó con una actividad práctica: preparar los retos, comprobar el acceso y ayudar a las personas participantes cuando aparecían dudas o problemas.</p>
+          <p class="section-label"><span>04</span> Retos y actividad</p>
+          <h2 id="challenges-title">Preparar contenido que también se pueda comprobar</h2>
+          <p>La actividad reunió retos empaquetados y una práctica web interactiva. Antes de abrir el acceso, cada contenido se revisó como parte de una experiencia completa para participantes.</p>
         </header>
 
         <div class="guide-split">
           <figure class="guide-figure reveal" data-reveal>
-            <img src="assets/img/kaizenlab/kaizenlab-ctfd-retos.png" alt="Listado de retos de demostración configurados para una actividad práctica" width="1347" height="790" loading="lazy" decoding="async">
-            <figcaption>Retos organizados por categoría y estado para la práctica de ciberseguridad.</figcaption>
+            <img src="assets/img/kaizenlab/kaizenlab-ctfd-retos.png" alt="Listado de retos configurados para una actividad práctica de ciberseguridad" width="1347" height="790" loading="lazy" decoding="async">
+            <figcaption>Catálogo de retos organizado por categoría, valor y estado de visibilidad.</figcaption>
           </figure>
           <div class="guide-split-copy reveal" data-reveal>
-            <h3>De la configuración a la experiencia real</h3>
-            <p>Una actividad no queda lista solo porque los servicios inicien. Antes de abrir el acceso se revisaron los contenidos, la visibilidad, los recorridos de usuario y las restricciones programadas.</p>
-            <p>Durante KaizenLab se prepararon actividades, se guio una competencia práctica y se atendieron preguntas e incidencias de <strong>15 estudiantes</strong>. El énfasis estuvo en aprendizaje, trabajo en equipo y resolución de problemas.</p>
-            <ul class="guide-checklist" aria-label="Validaciones previas">
-              <li>Comprobar el acceso con una cuenta de participante.</li>
-              <li>Confirmar que los retos y recursos se muestren cuando corresponde.</li>
-              <li>Revisar el servicio después de cada cambio significativo.</li>
+            <h3>De un reto aislado a una experiencia de aprendizaje</h3>
+            <p>Preparé los enunciados, recursos y comprobaciones de cada actividad. También revisé que el acceso, la visibilidad y el flujo de participación funcionaran antes de la práctica.</p>
+            <p>La facilitación no terminó al abrir el entorno. Expliqué el proceso, atendí preguntas y resolví incidencias para que el grupo pudiera concentrarse en aprender y colaborar.</p>
+            <ul class="guide-checklist" aria-label="Revisión de cada actividad">
+              <li>Revisar que el reto se muestre en el momento correcto.</li>
+              <li>Confirmar que los recursos descargables o interactivos respondan.</li>
+              <li>Validar el acceso desde una cuenta de participante, no solo de administración.</li>
+              <li>Comprobar que las soluciones privadas no formen parte del contenido expuesto.</li>
             </ul>
           </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="guide-section" aria-labelledby="quality-title">
+      <div class="container">
+        <header class="guide-section-head reveal" data-reveal>
+          <p class="section-label"><span>05</span> Automatización y calidad</p>
+          <h2 id="quality-title">No publicar sin una comprobación</h2>
+          <p>La parte repetitiva del proyecto se convirtió en pasos verificables. Eso permitió revisar el estado de los servicios y los entregables antes de la actividad, en lugar de depender solo de una inspección manual.</p>
+        </header>
+
+        <div class="guide-flow reveal" data-reveal>
+          <article><span>01</span><h3>Generar</h3><p>Preparar recursos y empaquetar los entregables de cada actividad.</p></article>
+          <article><span>02</span><h3>Comprobar</h3><p>Ejecutar verificaciones del contenido, el servicio y los recorridos esperados.</p></article>
+          <article><span>03</span><h3>Publicar</h3><p>Abrir solo lo que superó la revisión y mantener separadas las soluciones privadas.</p></article>
+        </div>
+
+        <div class="guide-table-wrap reveal" data-reveal>
+          <table class="guide-table">
+            <caption>Evidencia de calidad registrada en el proyecto</caption>
+            <thead><tr><th scope="col">Área</th><th scope="col">Comprobación</th><th scope="col">Aprendizaje</th></tr></thead>
+            <tbody>
+              <tr><td>Entregables</td><td>Verificadores independientes para los retos empaquetados.</td><td>Un archivo puede descargarse correctamente y aun así tener un problema; por eso debe revisarse su funcionamiento.</td></tr>
+              <tr><td>Servicio interactivo</td><td>Pruebas automatizadas y comprobaciones de estado antes de abrir el acceso.</td><td>La disponibilidad debe confirmarse desde el resultado, no suponerse por la instalación.</td></tr>
+              <tr><td>Seguridad</td><td>Separación entre los materiales de participantes y las soluciones privadas.</td><td>La preparación de una actividad incluye revisar qué información puede quedar expuesta.</td></tr>
+              <tr><td>Entrega</td><td>Versiones revisadas del paquete de publicación.</td><td>Documentar cambios permite comparar, corregir y volver a validar con orden.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="guide-callout reveal" data-reveal>
+          <p class="guide-callout-label">Regla de trabajo</p>
+          <p>Automatizar no reemplaza el criterio humano. Reduce errores repetitivos y deja tiempo para revisar lo importante: seguridad, claridad del reto y experiencia de quienes participan.</p>
         </div>
       </div>
     </section>
@@ -176,45 +243,73 @@
     <section class="guide-section guide-section-alt" aria-labelledby="incidents-title">
       <div class="container">
         <header class="guide-section-head reveal" data-reveal>
-          <p class="section-label"><span>04</span> Diagnóstico</p>
-          <h2 id="incidents-title">Convertir incidencias en reglas de trabajo</h2>
-          <p>La documentación original registró cuatro incidencias reales. En lugar de ocultarlas, el proyecto las usó para practicar un método: identificar el síntoma, aislar la causa, aplicar un cambio puntual y validar de nuevo.</p>
+          <p class="section-label"><span>06</span> Incidencias</p>
+          <h2 id="incidents-title">Cuatro fallos reales, cuatro reglas reutilizables</h2>
+          <p>La documentación técnica registró incidencias durante la puesta en marcha. En vez de ocultarlas, las convertí en una guía de diagnóstico para futuras prácticas.</p>
         </header>
 
         <div class="guide-table-wrap reveal" data-reveal>
           <table class="guide-table guide-table-compact">
-            <thead><tr><th scope="col">Situación observada</th><th scope="col">Aprendizaje aplicado</th></tr></thead>
+            <thead><tr><th scope="col">Situación observada</th><th scope="col">Qué revisé</th><th scope="col">Regla que quedó</th></tr></thead>
             <tbody>
-              <tr><td>Un servicio no tenía conectividad.</td><td>Revisar primero la configuración de red antes de atribuir el fallo a paquetes o DNS.</td></tr>
-              <tr><td>Un servicio no terminaba de iniciar.</td><td>Consultar estado y registros antes de intentar cambios amplios o reemplazos.</td></tr>
-              <tr><td>Una conexión usaba un protocolo que el servicio no esperaba.</td><td>Confirmar el tipo de conexión y el punto donde debe terminar el cifrado.</td></tr>
-              <tr><td>El acceso de participantes estaba cerrado pese a que los retos existían.</td><td>Validar horarios y restricciones desde una cuenta sin privilegios administrativos.</td></tr>
+              <tr><td>Un servicio no tenía conectividad.</td><td>La configuración de red antes de atribuir el error a paquetes o DNS.</td><td>Revisar primero la capa más cercana al síntoma.</td></tr>
+              <tr><td>Un servicio no terminaba de iniciar.</td><td>Estado, registros y dependencias antes de aplicar cambios amplios.</td><td>Diagnosticar con evidencia antes de reemplazar componentes.</td></tr>
+              <tr><td>Una conexión usaba un protocolo que el servicio no esperaba.</td><td>El tipo de conexión y el lugar donde debe terminar el cifrado.</td><td>Confirmar que cliente y servicio hablen el mismo protocolo.</td></tr>
+              <tr><td>El acceso de participantes estaba cerrado aunque los retos existían.</td><td>Horarios y restricciones desde una cuenta sin privilegios administrativos.</td><td>Validar siempre el recorrido real de una persona participante.</td></tr>
             </tbody>
           </table>
         </div>
 
         <div class="guide-callout reveal" data-reveal>
-          <p class="guide-callout-label">Método reutilizable</p>
-          <p><strong>Síntoma → causa → corrección → comprobación.</strong> Esta secuencia evita solucionar solo la apariencia del problema y deja una regla útil para futuras prácticas.</p>
+          <p class="guide-callout-label">Método aplicado</p>
+          <p><strong>Síntoma → causa → corrección → comprobación.</strong> Esta secuencia ayuda a no solucionar solo la apariencia del problema y deja una lección clara para el siguiente proyecto.</p>
         </div>
       </div>
     </section>
 
-    <section class="guide-section" aria-labelledby="report-title">
+    <section class="guide-section" aria-labelledby="operations-title">
       <div class="container">
         <header class="guide-section-head reveal" data-reveal>
-          <p class="section-label"><span>05</span> Informe público</p>
-          <h2 id="report-title">Documentación lista para compartir</h2>
-          <p>Descarga el resumen público derivado de la documentación técnica del proyecto. Incluye el objetivo, el método de trabajo, los aprendizajes y el criterio aplicado para proteger información sensible.</p>
+          <p class="section-label"><span>07</span> Operación y aprendizajes</p>
+          <h2 id="operations-title">Lo que funcionó y lo que sigue</h2>
+          <p>El laboratorio quedó validado para la actividad, pero el proyecto también permitió identificar mejoras necesarias para operar un entorno de este tipo con más madurez.</p>
+        </header>
+
+        <div class="guide-table-wrap reveal" data-reveal>
+          <table class="guide-table">
+            <caption>Resultados y siguientes pasos identificados</caption>
+            <thead><tr><th scope="col">Resultado</th><th scope="col">Aprendizaje</th><th scope="col">Siguiente mejora</th></tr></thead>
+            <tbody>
+              <tr><td>Funciones separadas y servicios validados.</td><td>La separación facilita revisar cada componente y limitar el impacto de un incidente.</td><td>Formalizar copias de seguridad y puntos de recuperación antes de actualizaciones.</td></tr>
+              <tr><td>Contenidos y flujos revisados antes de la actividad.</td><td>Una revisión con cuenta de participante encuentra problemas que no aparecen en administración.</td><td>Añadir monitorización externa y alertas de disponibilidad.</td></tr>
+              <tr><td>Opciones de acceso temporal evaluadas.</td><td>Una solución útil para pruebas no siempre es adecuada como mecanismo permanente.</td><td>Definir una exposición estable con proxy propio y cifrado administrado.</td></tr>
+              <tr><td>Incidencias documentadas como reglas de operación.</td><td>El conocimiento se vuelve reutilizable cuando se escribe y se comprueba.</td><td>Mantener una lista de verificación antes de cada nueva actividad.</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="guide-callout reveal" data-reveal>
+          <p class="guide-callout-label">Resultado personal</p>
+          <p>Este proyecto reforzó mi práctica en virtualización, administración de servicios, automatización, pruebas, documentación y facilitación. También confirmó que un entorno técnico funciona mejor cuando el proceso se explica y el equipo puede aprender de él.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="guide-section guide-section-alt" aria-labelledby="report-title">
+      <div class="container">
+        <header class="guide-section-head reveal" data-reveal>
+          <p class="section-label"><span>08</span> Informe público</p>
+          <h2 id="report-title">Documentación completa, sin exponer el laboratorio</h2>
+          <p>Descarga el informe público del proyecto. Resume la arquitectura, los retos, las validaciones, las incidencias y los aprendizajes, manteniendo fuera los datos que no deben publicarse.</p>
         </header>
 
         <div class="guide-download reveal" data-reveal>
           <div>
-            <p class="guide-download-label">PDF · 4 páginas · versión pública</p>
-            <h3>Informe público de KaizenLab</h3>
-            <p>Sin direcciones, hostnames, usuarios, rutas, secretos ni detalles operativos del laboratorio.</p>
+            <p class="guide-download-label">PDF · versión pública segura</p>
+            <h3>De cero a CTF — Informe público</h3>
+            <p>Incluye alcance, arquitectura, metodología, validación, incidencias y próximos pasos, sin direcciones, hostnames, usuarios, rutas ni secretos.</p>
           </div>
-          <a class="btn btn-primary" href="assets/docs/kaizenlab-informe-publico.pdf" download="KaizenLab-Informe-Publico-Abdiel-Camargo.pdf">
+          <a class="btn btn-primary" href="assets/docs/kaizenlab-informe-publico.pdf" download="De-cero-a-CTF-Informe-Publico-Abdiel-Camargo.pdf">
             Descargar informe <span aria-hidden="true">↓</span>
           </a>
         </div>

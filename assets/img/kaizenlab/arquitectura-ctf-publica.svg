@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+  <title id="title">Arquitectura pública del laboratorio CTF</title>
+  <desc id="desc">Diagrama de un flujo de trabajo con estación de preparación, entorno aislado, plataforma de actividad, servicio de práctica y participantes.</desc>
+  <rect width="1200" height="720" fill="#0c0e12"/>
+  <g opacity=".35" stroke="#30363d" stroke-width="1">
+    <path d="M0 90H1200M0 180H1200M0 270H1200M0 360H1200M0 450H1200M0 540H1200M0 630H1200"/>
+    <path d="M100 0V720M200 0V720M300 0V720M400 0V720M500 0V720M600 0V720M700 0V720M800 0V720M900 0V720M1000 0V720M1100 0V720"/>
+  </g>
+  <text x="70" y="82" fill="#f0f6fc" font-family="Arial, sans-serif" font-size="34" font-weight="700">Laboratorio CTF · arquitectura pública</text>
+  <text x="70" y="116" fill="#8b949e" font-family="Arial, sans-serif" font-size="18">Roles separados y validación sin exponer identificadores operativos.</text>
+
+  <g font-family="Arial, sans-serif">
+    <rect x="70" y="190" width="260" height="155" rx="12" fill="#161b22" stroke="#3b4654" stroke-width="2"/>
+    <text x="96" y="225" fill="#7ee787" font-size="15" font-weight="700">01 · PREPARACIÓN</text>
+    <text x="96" y="265" fill="#f0f6fc" font-size="24" font-weight="700">Estación de trabajo</text>
+    <text x="96" y="298" fill="#8b949e" font-size="17">Paquetes, automatización</text>
+    <text x="96" y="323" fill="#8b949e" font-size="17">y comprobaciones.</text>
+
+    <rect x="470" y="190" width="260" height="155" rx="12" fill="#161b22" stroke="#7ee787" stroke-width="2"/>
+    <text x="496" y="225" fill="#7ee787" font-size="15" font-weight="700">02 · ENTORNO AISLADO</text>
+    <text x="496" y="265" fill="#f0f6fc" font-size="24" font-weight="700">Virtualización</text>
+    <text x="496" y="298" fill="#8b949e" font-size="17">Funciones separadas</text>
+    <text x="496" y="323" fill="#8b949e" font-size="17">para la práctica.</text>
+
+    <rect x="870" y="190" width="260" height="155" rx="12" fill="#161b22" stroke="#3b4654" stroke-width="2"/>
+    <text x="896" y="225" fill="#7ee787" font-size="15" font-weight="700">03 · PARTICIPACIÓN</text>
+    <text x="896" y="265" fill="#f0f6fc" font-size="24" font-weight="700">Actividad CTF</text>
+    <text x="896" y="298" fill="#8b949e" font-size="17">Retos, acceso y</text>
+    <text x="896" y="323" fill="#8b949e" font-size="17">validación de usuario.</text>
+
+    <rect x="345" y="465" width="245" height="145" rx="12" fill="#121920" stroke="#3b4654" stroke-width="2"/>
+    <text x="371" y="500" fill="#7ee787" font-size="15" font-weight="700">FUNCIÓN A</text>
+    <text x="371" y="539" fill="#f0f6fc" font-size="22" font-weight="700">Plataforma</text>
+    <text x="371" y="570" fill="#8b949e" font-size="17">Retos y gestión</text>
+
+    <rect x="610" y="465" width="245" height="145" rx="12" fill="#121920" stroke="#3b4654" stroke-width="2"/>
+    <text x="636" y="500" fill="#7ee787" font-size="15" font-weight="700">FUNCIÓN B</text>
+    <text x="636" y="539" fill="#f0f6fc" font-size="22" font-weight="700">Servicio aislado</text>
+    <text x="636" y="570" fill="#8b949e" font-size="17">Práctica interactiva</text>
+  </g>
+
+  <g fill="none" stroke="#7ee787" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M330 268H448"/><path d="M438 258l10 10-10 10"/>
+    <path d="M730 268H848"/><path d="M838 258l10 10-10 10"/>
+    <path d="M600 345V420H467V443"/><path d="M457 433l10 10 10-10"/>
+    <path d="M600 345V420H732V443"/><path d="M722 433l10 10 10-10"/>
+    <path d="M590 537H610"/>
+  </g>
+  <text x="70" y="674" fill="#6e7681" font-family="Arial, sans-serif" font-size="16">Diagrama elaborado para la versión pública del proyecto. No incluye direcciones, usuarios, nombres de equipos ni rutas internas.</text>
+</svg>

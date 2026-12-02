@@ -4,38 +4,35 @@
 << /Type /Catalog /Pages 2 0 R /PageLayout /OneColumn >>
 endobj
 2 0 obj
-<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R 9 0 R] /Count 4 >>
+<< /Type /Pages /Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R] /Count 6 >>
 endobj
 3 0 obj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >> /F2 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >> >> >> /Contents 4 0 R >>
 endobj
 4 0 obj
-<< /Length 2352 >>
+<< /Length 2234 >>
 stream
 0.08 0.13 0.11 rg 0 802 595 40 re f
-BT /F2 8.5 Tf 0.94 g 1 0 0 1 48 816 Tm (KAIZENLAB  /  INFORME PUBLICO) Tj ET
-BT /F2 24 Tf 0.09 g 1 0 0 1 48 760 Tm (KaizenLab) Tj ET
-BT /F1 10.5 Tf 0.35 g 1 0 0 1 48 736 Tm (Laboratorio de aprendizaje, practica y resolucion de problemas) Tj ET
-BT /F2 12 Tf 0.09 g 1 0 0 1 48 694 Tm (Resumen) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 672 Tm (KaizenLab documenta una experiencia practica de aprendizaje orientada a preparar un) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 657 Tm (entorno aislado, organizar actividades tecnicas y comprobar su funcionamiento antes de) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 642 Tm (una actividad con estudiantes.) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 617 Tm (La bitacora original registro el montaje, la automatizacion, las pruebas y la atencion) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 602 Tm (de incidencias. Esta edicion publica conserva los aprendizajes y elimina detalles que no) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 587 Tm (deben exponerse.) Tj ET
-0.93 0.96 0.93 rg 42 551 511 44 re f
-BT /F1 9.5 Tf 0.22 g 1 0 0 1 52 562 Tm (Esta version no incluye direcciones, nombres de equipos, usuarios, rutas) Tj ET
-BT /F1 9.5 Tf 0.22 g 1 0 0 1 52 548 Tm (internas, identificadores, credenciales, secretos ni configuraciones que puedan) Tj ET
-BT /F1 9.5 Tf 0.22 g 1 0 0 1 52 534 Tm (revelar la infraestructura del laboratorio.) Tj ET
-BT /F2 12 Tf 0.09 g 1 0 0 1 48 504 Tm (Ficha publica) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 54 482 Tm (- Periodo documentado: noviembre de 2026.) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 54 463 Tm (- Enfoque: virtualizacion, servicios aislados, automatizacion, pruebas y) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 54 448 Tm (  diagnostico.) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 54 429 Tm (- Actividad: preparacion de retos y acompanamiento de una practica de ciberseguridad) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 54 414 Tm (  para estudiantes.) Tj ET
-BT /F2 12 Tf 0.09 g 1 0 0 1 48 395 Tm (Reconocimiento) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 373 Tm (Agradecimiento a Roberto Rubio y a Servidores Rapidos por hacer posible esta experiencia) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 358 Tm (de aprendizaje.) Tj ET
+BT /F2 8.5 Tf 0.94 g 1 0 0 1 48 816 Tm (DE CERO A CTF  /  INFORME PUBLICO) Tj ET
+BT /F2 24 Tf 0.09 g 1 0 0 1 48 760 Tm (De cero a CTF) Tj ET
+BT /F1 10.5 Tf 0.35 g 1 0 0 1 48 736 Tm (Infraestructura aislada, retos y validacion de una actividad de ciberseguridad) Tj ET
+BT /F2 12 Tf 0.09 g 1 0 0 1 48 695 Tm (Resumen) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 673 Tm (Este informe registra la version publica de un laboratorio CTF construido para) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 658 Tm (preparar una actividad practica de aprendizaje. El trabajo incluyo infraestructura,) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 643 Tm (separacion de funciones, retos, automatizacion, pruebas, diagnostico y facilitacion.) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 618 Tm (El nombre interno de la actividad fue KaizenLab. La pagina publica se titula De cero a) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 603 Tm (CTF porque explica de forma directa lo que se realizo: construir un laboratorio de) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 588 Tm (practica desde su base hasta la validacion de la experiencia de participantes.) Tj ET
+0.93 0.96 0.93 rg 42 512 511 58 re f
+BT /F1 9.5 Tf 0.22 g 1 0 0 1 52 563 Tm (Esta edicion no incluye direcciones de red, nombres de equipos, cuentas, rutas) Tj ET
+BT /F1 9.5 Tf 0.22 g 1 0 0 1 52 549 Tm (internas, identificadores, credenciales, secretos ni configuraciones que) Tj ET
+BT /F1 9.5 Tf 0.22 g 1 0 0 1 52 535 Tm (permitan reproducir o identificar la infraestructura original.) Tj ET
+BT /F2 12 Tf 0.09 g 1 0 0 1 48 493 Tm (Ficha publica) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 471 Tm (- Periodo documentado: noviembre de 2026.) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 453 Tm (- Alcance: virtualizacion, funciones aisladas, retos, automatizacion, pruebas y) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 438 Tm (  soporte.) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 420 Tm (- Tipo de actividad: laboratorio voluntario de aprendizaje; no es una plataforma de) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 405 Tm (  produccion.) Tj ET
 0.55 0.60 0.57 RG 48 47 m 547 47 l S
 BT /F1 8 Tf 0.37 g 1 0 0 1 48 31 Tm (Version publica segura  |  Abdiel Camargo  |  Noviembre 2026) Tj ET
 BT /F1 8 Tf 0.37 g 1 0 0 1 527 31 Tm (1) Tj ET
@@ -45,29 +42,30 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >> /F2 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >> >> >> /Contents 6 0 R >>
 endobj
 6 0 obj
-<< /Length 2329 >>
+<< /Length 2346 >>
 stream
 0.08 0.13 0.11 rg 0 802 595 40 re f
-BT /F2 8.5 Tf 0.94 g 1 0 0 1 48 816 Tm (KAIZENLAB  /  INFORME PUBLICO) Tj ET
-BT /F2 24 Tf 0.09 g 1 0 0 1 48 760 Tm (Objetivo y enfoque) Tj ET
-BT /F1 10.5 Tf 0.35 g 1 0 0 1 48 736 Tm (Una practica tecnica explicada sin exponer datos operativos) Tj ET
-BT /F2 12 Tf 0.09 g 1 0 0 1 48 694 Tm (Objetivo del laboratorio) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 672 Tm (El proyecto busco construir y validar una plataforma de practica desde componentes) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 657 Tm (controlados, con funciones separadas para reducir el impacto de cambios o fallos. La) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 642 Tm (prioridad fue aprender el proceso, no presentar un despliegue de produccion.) Tj ET
-BT /F2 12 Tf 0.09 g 1 0 0 1 48 617 Tm (Principios aplicados) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 54 595 Tm (- Separacion de funciones: la administracion de la actividad y el servicio) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 54 580 Tm (  interactivo se prepararon como roles distintos.) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 54 561 Tm (- Repetibilidad: la instalacion y el despliegue se apoyaron en pasos y) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 54 546 Tm (  comprobaciones que pudieran revisarse antes de cada uso.) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 54 527 Tm (- Validacion: se confirmaron estados del servicio y recorridos de usuario en lugar) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 54 512 Tm (  de asumir que una instalacion terminada era suficiente.) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 54 493 Tm (- Menor exposicion: los elementos de practica se mantuvieron aislados y la version) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 54 478 Tm (  publica se redujo a evidencia que no identifica el entorno.) Tj ET
-BT /F2 12 Tf 0.09 g 1 0 0 1 48 459 Tm (Participacion) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 437 Tm (Durante KaizenLab se prepararon actividades, se guio una competencia practica y se) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 422 Tm (atendieron preguntas e incidencias de 15 estudiantes. La experiencia puso el foco en) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 407 Tm (aprendizaje, trabajo en equipo y resolucion de problemas.) Tj ET
+BT /F2 8.5 Tf 0.94 g 1 0 0 1 48 816 Tm (DE CERO A CTF  /  INFORME PUBLICO) Tj ET
+BT /F2 24 Tf 0.09 g 1 0 0 1 48 760 Tm (Del objetivo al laboratorio) Tj ET
+BT /F1 10.5 Tf 0.35 g 1 0 0 1 48 736 Tm (Que se preparo y por que el proceso fue mas amplio que publicar retos) Tj ET
+BT /F2 12 Tf 0.09 g 1 0 0 1 48 695 Tm (El reto) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 673 Tm (La actividad necesitaba mas que una lista de ejercicios. Debia contar con un entorno) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 658 Tm (controlado, contenidos que funcionaran, acceso comprobado y una forma ordenada de) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 643 Tm (responder cuando surgiera un problema. Por eso el trabajo se organizo en cuatro) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 628 Tm (etapas: montar, construir, comprobar y facilitar.) Tj ET
+BT /F2 12 Tf 0.09 g 1 0 0 1 48 603 Tm (Trabajo realizado) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 581 Tm (- Montar una base de virtualizacion y preparar las funciones necesarias para la) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 566 Tm (  actividad.) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 548 Tm (- Separar la gestion de la actividad de la practica web interactiva.) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 530 Tm (- Preparar 13 actividades: 12 retos empaquetados y un servicio de practica) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 515 Tm (  interactivo.) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 497 Tm (- Comprobar servicios, recursos, visibilidad, horarios y acceso desde una cuenta de) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 482 Tm (  participante.) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 464 Tm (- Guiar la actividad, explicar el proceso y atender dudas e incidencias.) Tj ET
+BT /F2 12 Tf 0.09 g 1 0 0 1 48 446 Tm (Criterio de exito) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 424 Tm (El laboratorio se considero listo cuando cada elemento podia revisarse por su funcion:) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 409 Tm (la plataforma mostraba los retos, los recursos respondian, el servicio interactivo) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 394 Tm (estaba disponible y una persona participante podia completar el recorrido previsto.) Tj ET
 0.55 0.60 0.57 RG 48 47 m 547 47 l S
 BT /F1 8 Tf 0.37 g 1 0 0 1 48 31 Tm (Version publica segura  |  Abdiel Camargo  |  Noviembre 2026) Tj ET
 BT /F1 8 Tf 0.37 g 1 0 0 1 527 31 Tm (2) Tj ET
@@ -77,32 +75,33 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >> /F2 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >> >> >> /Contents 8 0 R >>
 endobj
 8 0 obj
-<< /Length 2539 >>
+<< /Length 2494 >>
 stream
 0.08 0.13 0.11 rg 0 802 595 40 re f
-BT /F2 8.5 Tf 0.94 g 1 0 0 1 48 816 Tm (KAIZENLAB  /  INFORME PUBLICO) Tj ET
-BT /F2 24 Tf 0.09 g 1 0 0 1 48 760 Tm (Proceso de trabajo) Tj ET
-BT /F1 10.5 Tf 0.35 g 1 0 0 1 48 736 Tm (Del montaje a la validacion antes de la actividad) Tj ET
-BT /F2 12 Tf 0.09 g 1 0 0 1 48 694 Tm (1. Preparar) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 672 Tm (Se instalo el entorno base y se definieron funciones separadas para la plataforma y el) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 657 Tm (servicio de practica. Tambien se reviso que cada componente contara con los recursos y) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 642 Tm (el acceso necesarios para su finalidad.) Tj ET
-BT /F2 12 Tf 0.09 g 1 0 0 1 48 617 Tm (2. Desplegar y comprobar) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 595 Tm (Se utilizaron procedimientos de despliegue y comprobaciones de estado para detectar) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 580 Tm (errores tempranos. Las pruebas incluyeron la disponibilidad del servicio, la carga de) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 565 Tm (contenidos y la experiencia esperada de una persona participante.) Tj ET
-BT /F2 12 Tf 0.09 g 1 0 0 1 48 540 Tm (3. Diagnosticar) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 518 Tm (La documentacion original registro cuatro incidencias reales. El metodo fue distinguir) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 503 Tm (el sintoma de la causa, revisar la capa adecuada, aplicar un cambio puntual y repetir la) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 488 Tm (validacion desde la perspectiva del usuario.) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 54 463 Tm (- Conectividad: revisar primero la configuracion de red antes de interpretar un) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 54 448 Tm (  fallo como problema de paquetes o DNS.) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 54 429 Tm (- Inicio de servicios: inspeccionar estado y registros antes de intentar reemplazos) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 54 414 Tm (  o cambios amplios.) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 54 395 Tm (- Protocolos: confirmar que el tipo de conexion coincida con el servicio que recibe) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 54 380 Tm (  la solicitud.) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 54 361 Tm (- Acceso programado: validar horarios y restricciones con una cuenta sin privilegios) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 54 346 Tm (  administrativos.) Tj ET
+BT /F2 8.5 Tf 0.94 g 1 0 0 1 48 816 Tm (DE CERO A CTF  /  INFORME PUBLICO) Tj ET
+BT /F2 24 Tf 0.09 g 1 0 0 1 48 760 Tm (Arquitectura publica) Tj ET
+BT /F1 10.5 Tf 0.35 g 1 0 0 1 48 736 Tm (Una separacion de responsabilidades que reduce el impacto de los fallos) Tj ET
+BT /F2 12 Tf 0.09 g 1 0 0 1 48 695 Tm (Funciones del entorno) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 673 Tm (La arquitectura separo la estacion de preparacion del entorno de virtualizacion.) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 658 Tm (Dentro del entorno, la plataforma de actividad y el servicio de practica interactiva) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 643 Tm (se prepararon como funciones distintas. Esta decision ayudo a revisar cada componente) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 628 Tm (con un proposito claro.) Tj ET
+BT /F2 12 Tf 0.09 g 1 0 0 1 48 603 Tm (Flujo de trabajo) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 581 Tm (- Preparacion: generar recursos, empaquetar entregables y ejecutar comprobaciones) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 566 Tm (  previas.) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 548 Tm (- Entorno aislado: alojar funciones separadas para la plataforma y el servicio de) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 533 Tm (  practica.) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 515 Tm (- Actividad CTF: presentar retos, controlar acceso y revisar la experiencia de) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 500 Tm (  participantes.) Tj ET
+BT /F2 12 Tf 0.09 g 1 0 0 1 48 482 Tm (Principios aplicados) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 460 Tm (- Separacion de funciones para evitar que un cambio afecte todo el laboratorio.) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 442 Tm (- Verificacion antes de publicar en lugar de asumir que una instalacion terminada) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 427 Tm (  es suficiente.) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 409 Tm (- Minima exposicion de materiales: las soluciones privadas no forman parte del) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 394 Tm (  contenido de participantes.) Tj ET
+0.93 0.96 0.93 rg 42 339 511 44 re f
+BT /F1 9.5 Tf 0.22 g 1 0 0 1 52 376 Tm (El diagrama publicado en el portafolio conserva estas decisiones de diseno sin) Tj ET
+BT /F1 9.5 Tf 0.22 g 1 0 0 1 52 362 Tm (revelar parametros de red, equipos ni cuentas internas.) Tj ET
 0.55 0.60 0.57 RG 48 47 m 547 47 l S
 BT /F1 8 Tf 0.37 g 1 0 0 1 48 31 Tm (Version publica segura  |  Abdiel Camargo  |  Noviembre 2026) Tj ET
 BT /F1 8 Tf 0.37 g 1 0 0 1 527 31 Tm (3) Tj ET
@@ -112,60 +111,127 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >> /F2 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >> >> >> /Contents 10 0 R >>
 endobj
 10 0 obj
-<< /Length 2845 >>
+<< /Length 2314 >>
 stream
 0.08 0.13 0.11 rg 0 802 595 40 re f
-BT /F2 8.5 Tf 0.94 g 1 0 0 1 48 816 Tm (KAIZENLAB  /  INFORME PUBLICO) Tj ET
-BT /F2 24 Tf 0.09 g 1 0 0 1 48 760 Tm (Calidad, seguridad y aprendizajes) Tj ET
-BT /F1 10.5 Tf 0.35 g 1 0 0 1 48 736 Tm (Criterios que guiaron la publicacion de esta version) Tj ET
-BT /F2 12 Tf 0.09 g 1 0 0 1 48 694 Tm (Comprobaciones realizadas) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 54 672 Tm (- Revisar la separacion de funciones y el recorrido de usuario antes de abrir la) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 54 657 Tm (  actividad.) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 54 638 Tm (- Usar verificaciones automatizadas y controles de estado como apoyo a la revision) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 54 623 Tm (  manual.) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 54 604 Tm (- Documentar sintomas, decisiones, correcciones y una regla operativa para evitar) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 54 589 Tm (  repetir cada incidente.) Tj ET
-BT /F2 12 Tf 0.09 g 1 0 0 1 48 570 Tm (Criterio de seguridad publica) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 548 Tm (Las capturas y este informe fueron seleccionados para mostrar el proceso sin revelar) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 533 Tm (informacion de infraestructura. Por esa razon se ocultan o se omiten direcciones de red,) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 518 Tm (nombres de host, cuentas, rutas, valores de configuracion, credenciales, huellas y otros) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 503 Tm (identificadores internos.) Tj ET
-BT /F2 12 Tf 0.09 g 1 0 0 1 48 478 Tm (Resultado de aprendizaje) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 456 Tm (KaizenLab fortalecio habilidades de virtualizacion, administracion de servicios,) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 441 Tm (automatizacion, validacion, soporte a participantes y solucion de problemas. El valor) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 426 Tm (del proyecto esta en el metodo de trabajo y en la capacidad de comprobar cada cambio de) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 411 Tm (forma responsable.) Tj ET
-0.93 0.96 0.93 rg 42 375 511 44 re f
-BT /F1 9.5 Tf 0.22 g 1 0 0 1 52 386 Tm (Este documento es una sintesis publica derivada de la documentacion tecnica del) Tj ET
-BT /F1 9.5 Tf 0.22 g 1 0 0 1 52 372 Tm (proyecto. No sustituye la bitacora interna ni debe utilizarse para reproducir) Tj ET
-BT /F1 9.5 Tf 0.22 g 1 0 0 1 52 358 Tm (la infraestructura original.) Tj ET
-BT /F2 12 Tf 0.09 g 1 0 0 1 48 328 Tm (Agradecimiento) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 306 Tm (Roberto Rubio y Servidores Rapidos hicieron posible este proyecto. Gracias por el apoyo) Tj ET
-BT /F1 10 Tf 0.20 g 1 0 0 1 48 291 Tm (a esta experiencia de aprendizaje.) Tj ET
+BT /F2 8.5 Tf 0.94 g 1 0 0 1 48 816 Tm (DE CERO A CTF  /  INFORME PUBLICO) Tj ET
+BT /F2 24 Tf 0.09 g 1 0 0 1 48 760 Tm (Retos, automatizacion y calidad) Tj ET
+BT /F1 10.5 Tf 0.35 g 1 0 0 1 48 736 Tm (Como se convirtio la preparacion en pasos repetibles y comprobables) Tj ET
+BT /F2 12 Tf 0.09 g 1 0 0 1 48 695 Tm (Contenido de la actividad) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 673 Tm (El laboratorio reunio 12 retos empaquetados y un servicio web interactivo. Cada) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 658 Tm (actividad requirio revisar el enunciado, los recursos y el resultado esperado. La) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 643 Tm (finalidad no era solamente entregar archivos, sino ofrecer una experiencia clara para) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 628 Tm (practicar, colaborar y resolver problemas.) Tj ET
+BT /F2 12 Tf 0.09 g 1 0 0 1 48 603 Tm (Proceso de calidad) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 581 Tm (- Generar y empaquetar recursos de forma repetible antes de cada entrega.) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 563 Tm (- Ejecutar verificadores independientes para confirmar el funcionamiento de los) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 548 Tm (  retos.) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 530 Tm (- Comprobar disponibilidad del servicio interactivo y repetir pruebas tras cambios) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 515 Tm (  importantes.) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 497 Tm (- Revisar el recorrido desde una cuenta de participante y no solo desde) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 482 Tm (  administracion.) Tj ET
+BT /F2 12 Tf 0.09 g 1 0 0 1 48 464 Tm (Que aporto la automatizacion) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 442 Tm (Las comprobaciones automaticas ayudaron a reducir errores repetitivos y a dejar) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 427 Tm (evidencia de cada revision. Sin embargo, no sustituyeron la revision humana. Tambien) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 412 Tm (fue necesario evaluar claridad, seguridad, visibilidad y la experiencia que recibiria) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 397 Tm (cada participante.) Tj ET
 0.55 0.60 0.57 RG 48 47 m 547 47 l S
 BT /F1 8 Tf 0.37 g 1 0 0 1 48 31 Tm (Version publica segura  |  Abdiel Camargo  |  Noviembre 2026) Tj ET
 BT /F1 8 Tf 0.37 g 1 0 0 1 527 31 Tm (4) Tj ET
 endstream
 endobj
 11 0 obj
-<< /Title (KaizenLab - Informe publico) /Author (Abdiel Camargo) /Subject (Resumen publico seguro del proyecto KaizenLab) /Creator (Portfolio Abdiel Camargo) >>
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >> /F2 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >> >> >> /Contents 12 0 R >>
+endobj
+12 0 obj
+<< /Length 2306 >>
+stream
+0.08 0.13 0.11 rg 0 802 595 40 re f
+BT /F2 8.5 Tf 0.94 g 1 0 0 1 48 816 Tm (DE CERO A CTF  /  INFORME PUBLICO) Tj ET
+BT /F2 24 Tf 0.09 g 1 0 0 1 48 760 Tm (Diagnostico y operacion) Tj ET
+BT /F1 10.5 Tf 0.35 g 1 0 0 1 48 736 Tm (Incidencias reales convertidas en reglas de trabajo para futuras practicas) Tj ET
+BT /F2 12 Tf 0.09 g 1 0 0 1 48 695 Tm (Cuatro situaciones documentadas) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 673 Tm (- Conectividad: se reviso la configuracion de red antes de asumir que el problema) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 658 Tm (  era de paquetes o DNS.) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 640 Tm (- Inicio de servicio: se inspeccionaron estado, registros y dependencias antes de) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 625 Tm (  aplicar cambios amplios.) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 607 Tm (- Protocolo: se confirmo que el tipo de conexion fuera compatible con el servicio) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 592 Tm (  que recibia la solicitud.) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 574 Tm (- Acceso programado: se validaron horarios y restricciones desde una cuenta sin) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 559 Tm (  privilegios administrativos.) Tj ET
+BT /F2 12 Tf 0.09 g 1 0 0 1 48 541 Tm (Metodo aplicado) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 519 Tm (Cada problema se trabajo con la misma secuencia: sintoma, causa, correccion y) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 504 Tm (comprobacion. El objetivo fue evitar soluciones superficiales y dejar una regla que) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 489 Tm (ayudara a diagnosticar situaciones similares en el futuro.) Tj ET
+BT /F2 12 Tf 0.09 g 1 0 0 1 48 464 Tm (Siguientes mejoras identificadas) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 442 Tm (- Formalizar copias de seguridad y puntos de recuperacion antes de actualizaciones.) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 424 Tm (- Agregar monitorizacion externa y alertas de disponibilidad.) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 406 Tm (- Definir una exposicion estable con proxy propio y cifrado administrado para) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 391 Tm (  futuros usos.) Tj ET
+0.55 0.60 0.57 RG 48 47 m 547 47 l S
+BT /F1 8 Tf 0.37 g 1 0 0 1 48 31 Tm (Version publica segura  |  Abdiel Camargo  |  Noviembre 2026) Tj ET
+BT /F1 8 Tf 0.37 g 1 0 0 1 527 31 Tm (5) Tj ET
+endstream
+endobj
+13 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >> /F2 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding >> >> >> /Contents 14 0 R >>
+endobj
+14 0 obj
+<< /Length 2468 >>
+stream
+0.08 0.13 0.11 rg 0 802 595 40 re f
+BT /F2 8.5 Tf 0.94 g 1 0 0 1 48 816 Tm (DE CERO A CTF  /  INFORME PUBLICO) Tj ET
+BT /F2 24 Tf 0.09 g 1 0 0 1 48 760 Tm (Aprendizajes y publicacion segura) Tj ET
+BT /F1 10.5 Tf 0.35 g 1 0 0 1 48 736 Tm (Lo que el proyecto demostro y lo que esta version decide no publicar) Tj ET
+BT /F2 12 Tf 0.09 g 1 0 0 1 48 695 Tm (Competencias reforzadas) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 673 Tm (- Virtualizacion, administracion de servicios, automatizacion y validacion de) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 658 Tm (  disponibilidad.) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 640 Tm (- Creacion de retos, empaquetado de recursos y separacion entre material publico y) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 625 Tm (  soluciones privadas.) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 607 Tm (- Diagnostico de incidencias, documentacion de decisiones y soporte durante una) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 592 Tm (  actividad tecnica.) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 574 Tm (- Comunicacion del proceso para que la practica se convierta en una experiencia de) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 54 559 Tm (  aprendizaje.) Tj ET
+BT /F2 12 Tf 0.09 g 1 0 0 1 48 541 Tm (Criterio de seguridad publica) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 519 Tm (Las capturas y los textos se seleccionaron para mostrar el trabajo sin exponer) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 504 Tm (informacion operativa. Por esta razon, se ocultan o se omiten direcciones, nombres de) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 489 Tm (host, usuarios, rutas, valores de configuracion, huellas y otros identificadores) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 474 Tm (internos.) Tj ET
+0.93 0.96 0.93 rg 42 398 511 58 re f
+BT /F1 9.5 Tf 0.22 g 1 0 0 1 52 449 Tm (Este informe es una sintesis publica derivada de la documentacion tecnica) Tj ET
+BT /F1 9.5 Tf 0.22 g 1 0 0 1 52 435 Tm (original. No sustituye la bitacora interna ni debe utilizarse para reproducir) Tj ET
+BT /F1 9.5 Tf 0.22 g 1 0 0 1 52 421 Tm (la infraestructura original.) Tj ET
+BT /F2 12 Tf 0.09 g 1 0 0 1 48 379 Tm (Agradecimiento) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 357 Tm (Gracias a Roberto Rubio y a Servidores Rapidos por hacer posible esta experiencia de) Tj ET
+BT /F1 10 Tf 0.20 g 1 0 0 1 48 342 Tm (aprendizaje.) Tj ET
+0.55 0.60 0.57 RG 48 47 m 547 47 l S
+BT /F1 8 Tf 0.37 g 1 0 0 1 48 31 Tm (Version publica segura  |  Abdiel Camargo  |  Noviembre 2026) Tj ET
+BT /F1 8 Tf 0.37 g 1 0 0 1 527 31 Tm (6) Tj ET
+endstream
+endobj
+15 0 obj
+<< /Title (De cero a CTF - Informe publico) /Author (Abdiel Camargo) /Subject (Resumen publico seguro del proyecto CTF) /Creator (Portfolio Abdiel Camargo) >>
 endobj
 xref
-0 12
+0 16
 0000000000 65535 f
 0000000015 00000 n
 0000000087 00000 n
-0000000162 00000 n
-0000000455 00000 n
-0000002858 00000 n
-0000003151 00000 n
-0000005531 00000 n
-0000005824 00000 n
-0000008414 00000 n
-0000008708 00000 n
-0000011605 00000 n
+0000000176 00000 n
+0000000469 00000 n
+0000002754 00000 n
+0000003047 00000 n
+0000005444 00000 n
+0000005737 00000 n
+0000008282 00000 n
+0000008576 00000 n
+0000010942 00000 n
+0000011237 00000 n
+0000013595 00000 n
+0000013890 00000 n
+0000016410 00000 n
 trailer
-<< /Size 12 /Root 1 0 R /Info 11 0 R >>
+<< /Size 16 /Root 1 0 R /Info 15 0 R >>
 startxref
-11782
+16585
 %%EOF
